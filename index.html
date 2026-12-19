@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad · Appagon</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #09090b;
+      --card: #121216;
+      --border: #27272a;
+      --text: #fafafa;
+      --muted: #a1a1aa;
+      --accent: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      border: 2px solid var(--text);
+      background: var(--card);
+      box-shadow: 6px 6px 0 var(--accent);
+      padding: 24px;
+      margin-bottom: 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: 0.04em; }
+    h2 { margin: 28px 0 10px; font-size: 18px; color: var(--accent); text-transform: uppercase; }
+    h3 { margin: 18px 0 6px; font-size: 15px; color: var(--text); }
+    p, li { color: var(--muted); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; }
+    section {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      padding: 22px 24px;
+      margin-bottom: 20px;
+    }
+    .tag {
+      display: inline-block;
+      border: 1.5px solid var(--accent);
+      color: var(--accent);
+      padding: 2px 8px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 8px;
+    }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+    code { color: var(--text); background: #1e1e24; padding: 1px 5px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Appagon · Política de Privacidad</h1>
+      <div>Última actualización: Diciembre 2026 · Paquete: <code>com.apagon.app</code></div>
+      <span class="tag">100% LOCAL · SIN SERVIDORES PROPIOS</span>
+    </header>
+
+    <section>
+      <h2>Español</h2>
+      <p><strong>Appagon</strong> es una aplicación de productividad y bienestar digital diseñada bajo un principio estricto de privacidad local: tus reglas, estadísticas, tiempos de uso y preferencias permanecen exclusivamente en tu dispositivo y <strong>no se transmiten a servidores propios ni a terceros con fines publicitarios</strong>.</p>
+
+      <h3>1. Datos almacenados localmente</h3>
+      <ul>
+        <li>Configuración de reglas, ciclos de enfoque, perfiles, logros y estadísticas de los últimos 28 días.</li>
+        <li>PIN de 4 dígitos y/o token de código QR configurados por el usuario para proteger cambios.</li>
+        <li>Resumen temporal de notificaciones retenidas (si el usuario concede el permiso opcional de acceso a notificaciones en la variante compatible).</li>
+        <li>No se realiza copia de seguridad automática en la nube (<code>allowBackup="false"</code>).</li>
+      </ul>
+
+      <h3>2. Uso de permisos del dispositivo</h3>
+      <ul>
+        <li><strong>Acceso a datos de uso (<code>PACKAGE_USAGE_STATS</code>)</strong>: detecta únicamente qué aplicación está en primer plano para contabilizar límites de tiempo y sesiones.</li>
+        <li><strong>Mostrar sobre otras apps (<code>SYSTEM_ALERT_WINDOW</code>)</strong>: permite mostrar la pantalla de atenuación y apagado cuando superas tus límites.</li>
+        <li><strong>Acceso a No molestar (<code>ACCESS_NOTIFICATION_POLICY</code>)</strong>: silencia y oculta notificaciones durante un apagado Normal o Estricto sin leer su contenido.</li>
+        <li><strong>Acceso a notificaciones (opcional)</strong>: permite retener alertas distractoras durante el apagón o según tus reglas. Nunca se envían fuera del dispositivo.</li>
+        <li><strong>Cámara (<code>CAMERA</code>, opcional)</strong>: utilizada únicamente en tiempo real en el dispositivo para escanear el código QR vinculado en el modo de protección Estricto. Appagon no captura, almacena ni sube fotos ni videos.</li>
+      </ul>
+
+      <h3>3. Compras y suscripciones</h3>
+      <p>Las compras de <strong>Appagon PRO</strong> (suscripción mensual, suscripción anual con prueba gratuita o pago único de por vida) son procesadas íntegramente por <strong>Google Play Billing</strong>. Appagon no recibe ni almacena datos de tarjetas ni información bancaria.</p>
+
+      <h3>4. Retención y eliminación</h3>
+      <p>Puedes eliminar todos tus datos locales en cualquier momento borrando los datos de la aplicación en los ajustes de Android o desinstalando Appagon.</p>
+
+      <h3>5. Contacto</h3>
+      <p>Para dudas sobre esta política de privacidad, contáctanos en: <a href="mailto:soporte.appagon@gmail.com" style="color: var(--accent);">soporte.appagon@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>English</h2>
+      <p><strong>Appagon</strong> is a digital wellbeing and focus application built with a strict local-first privacy model: your rules, focus cycles, statistics, and preferences remain strictly on your device and are <strong>never transmitted to developer servers or sold for advertising</strong>.</p>
+
+      <h3>1. Local Storage</h3>
+      <ul>
+        <li>Rule configurations, focus profiles, achievements, and local 28-day usage summaries.</li>
+        <li>Optional 4-digit PIN and/or QR token used exclusively to lock settings.</li>
+        <li>Local summary of held distracting notifications (only if the user grants optional Notification Access).</li>
+        <li>Android cloud Auto Backup is disabled (<code>allowBackup="false"</code>).</li>
+      </ul>
+
+      <h3>2. Device Permissions</h3>
+      <ul>
+        <li><strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>)</strong>: checks which app is in the foreground solely to enforce screen-time and session limits.</li>
+        <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>)</strong>: renders the blackout screen when configured focus limits are reached.</li>
+        <li><strong>Do Not Disturb Access (<code>ACCESS_NOTIFICATION_POLICY</code>)</strong>: automatically hides notifications during Normal or Strict blackouts without reading notification text.</li>
+        <li><strong>Notification Access (optional)</strong>: holds distracting alerts during blackouts or under user rules. Nothing leaves the device.</li>
+        <li><strong>Camera (<code>CAMERA</code>, optional)</strong>: used locally in real time solely to scan your bound QR unlock key for Strict configuration protection. No photos or videos are saved or uploaded.</li>
+      </ul>
+
+      <h3>3. Payments & Subscriptions</h3>
+      <p><strong>Appagon PRO</strong> plans (monthly, annual with free trial, or lifetime one-time purchase) are processed securely by <strong>Google Play Billing</strong>. Appagon never accesses or stores payment card or banking details.</p>
+
+      <h3>4. Data Deletion</h3>
+      <p>You can delete all local data anytime by clearing Appagon’s storage in Android Settings or uninstalling the app.</p>
+
+      <h3>5. Contact</h3>
+      <p>Questions about this policy: <a href="mailto:soporte.appagon@gmail.com" style="color: var(--accent);">soporte.appagon@gmail.com</a></p>
+    </section>
+  </div>
+</body>
+</html>
