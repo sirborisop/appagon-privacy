@@ -83,6 +83,7 @@
         <li><strong>Mostrar sobre otras apps (<code>SYSTEM_ALERT_WINDOW</code>)</strong>: permite mostrar la pantalla de atenuación y apagado cuando superas tus límites.</li>
         <li><strong>Acceso a No molestar (<code>ACCESS_NOTIFICATION_POLICY</code>)</strong>: silencia y oculta notificaciones durante un apagado Normal o Estricto sin leer su contenido.</li>
         <li><strong>Acceso a notificaciones (opcional)</strong>: permite retener alertas distractoras durante el apagón o según tus reglas. Nunca se envían fuera del dispositivo.</li>
+        <li><strong>Servicio de Accesibilidad (<code>AccessibilityService</code>, opcional en la variante completa)</strong>: usado exclusivamente de forma local en el dispositivo para detectar URLs de sitios web bloqueados, filtro de contenido +18, secciones Shorts/Reels, Historias/Estados y palabras clave configuradas por el usuario con fines de bienestar digital. No graba pantalla, no recopila ni transmite datos fuera del dispositivo, y excluye automáticamente apps bancarias/financieras y campos de contraseña (<code>isPassword</code>).</li>
         <li><strong>Cámara (<code>CAMERA</code>, opcional)</strong>: utilizada únicamente en tiempo real en el dispositivo para escanear el código QR vinculado en el modo de protección Estricto. Appagon no captura, almacena ni sube fotos ni videos.</li>
       </ul>
 
@@ -114,6 +115,7 @@
         <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>)</strong>: renders the blackout screen when configured focus limits are reached.</li>
         <li><strong>Do Not Disturb Access (<code>ACCESS_NOTIFICATION_POLICY</code>)</strong>: automatically hides notifications during Normal or Strict blackouts without reading notification text.</li>
         <li><strong>Notification Access (optional)</strong>: holds distracting alerts during blackouts or under user rules. Nothing leaves the device.</li>
+        <li><strong>Accessibility Service (<code>AccessibilityService</code>, optional in the full variant)</strong>: used strictly locally on the device to detect blocked website URLs, +18 adult content filtering, Shorts/Reels sections, Stories/Status feeds, and user-configured keywords for digital wellbeing enforcement. It never records the screen, never collects or transmits data off the device, and automatically excludes banking/finance apps and password fields (<code>isPassword</code>).</li>
         <li><strong>Camera (<code>CAMERA</code>, optional)</strong>: used locally in real time solely to scan your bound QR unlock key for Strict configuration protection. No photos or videos are saved or uploaded.</li>
       </ul>
 
